@@ -5,3 +5,8 @@
 
 houses = {"khan": "Orangi", "shehzad": "Banaras", "shahana": "Baldia"}
 print(houses["shehzad"])
+
+# Adding values to a dictionary:
+houses["Hermione"] = "Gryffindor"
+# Print out Hermione's House:
+print(houses["Hermione"])

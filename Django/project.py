@@ -36,7 +36,7 @@
 # 200 OK is a response code, like the page was return succesfully
 # Content-Type text/html is the fomat of the data that's coming back in this response which is html data
 
-# Status code   |   Descripteion
+# Status code   |   Description
     # 200       |   OK
     # 301       |   Moved Permenantly (you redirect from one site to another)
     # 403       |   Forbidden (You are trying to get access which is not allowed to you)
@@ -53,4 +53,4 @@
 
 # To create Django Project:
 #   cmd: django-admin startproject PROJECT_NAME 
-#   it will create a stater files to be ready to process of building web application
+#   it will create a starter files to be ready to process of building web application
